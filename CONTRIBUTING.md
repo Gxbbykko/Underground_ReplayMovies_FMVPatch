@@ -2,7 +2,7 @@
 
 [← Project overview](README.md) · [Support](SUPPORT.md) · [Security](SECURITY.md)
 
-Thanks for helping improve the accuracy and presentation of this Need for Speed: Underground (2003) engineering archive. The repository currently accepts **documentation-oriented** work; ReplayMovies and FMVFix source trees are published on their respective branches. Proposals must stay within the two authorized source areas; compiled builds and game/movie assets remain excluded.
+Thanks for helping improve the accuracy and presentation of this Need for Speed: Underground (2003) engineering archive. The repository currently accepts **documentation-oriented** work; ReplayMovies and FMVFix source trees are published on their respective branches and mirrored under `source/` on `main`. Proposals must stay within the two authorized source areas; compiled builds and game/movie assets remain excluded.
 
 ## Choose the right branch
 

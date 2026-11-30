@@ -7,7 +7,7 @@
 [Explore ReplayMovies](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/ReplayMovies) · [Explore FMVFix](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVFix) · [Explore FMVPatch](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVPatch)
 
 > [!IMPORTANT]
-> This repository is a **documentation-first engineering archive**, not a download mirror. The official [Nexus Mods release page](https://www.nexusmods.com/needforspeedunderground/mods/33) is the central entry point for the ReplayMovies and FMVFix plugins and information about the optional movie packages. Original source and Visual Studio project files for the two plugins are on the `ReplayMovies` and `FMVFix` branches; compiled binaries and movie assets are not hosted here. Selected in-game screenshots document the interface and playback modes.
+> This repository is a **documentation-first engineering archive**, not a download mirror. The official [Nexus Mods release page](https://www.nexusmods.com/needforspeedunderground/mods/33) is the central entry point for the ReplayMovies and FMVFix plugins and information about the optional movie packages. Original source and Visual Studio project files are available under [ReplayMovies](source/ReplayMovies) and [FMVFix](source/FMVFix), with their respective engineering branches preserved; compiled binaries and movie assets are not hosted here. Selected in-game screenshots document the interface and playback modes.
 
 ## Downloads — plugins and movie packages
 
@@ -52,7 +52,7 @@ All images are user-provided **2560 × 1440 screen captures**. The Xbox/1080p/4K
 | **[FMVFix](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVFix)** | Adapts Xbox-origin `.mad` cinematics to the native PC movie subsystem. | **Compatibility framework completed** | [Compatibility](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/blob/FMVFix/docs/COMPATIBILITY_FIXES.md) · [Validation](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/blob/FMVFix/docs/VALIDATION.md) |
 | **[FMVPatch](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVPatch)** | Documents optional playback of **offline AI-upscaled 1080p/4K HEVC MP4** picture through FMVFix. | **Runtime validated · known prewarm limitation** | [Pipeline](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/blob/FMVPatch/docs/UPSCALING_PIPELINE.md) · [Validation](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/blob/FMVPatch/docs/VALIDATION.md) |
 
-`main` is the publication hub. The other three named branches are **permanent documentation areas, not branches to merge automatically**. There are **two primary ASI implementations**, not three: ReplayMovies and FMVFix. FMVPatch functionality belongs to the integrated FMVFix implementation.
+`main` is the publication hub and contains source snapshots of ReplayMovies and FMVFix under `source/`. The other three named branches are **permanent documentation areas, not branches to merge automatically**. There are **two primary ASI implementations**, not three: ReplayMovies and FMVFix. FMVPatch functionality belongs to the integrated FMVFix implementation.
 
 ## How the systems fit together
 

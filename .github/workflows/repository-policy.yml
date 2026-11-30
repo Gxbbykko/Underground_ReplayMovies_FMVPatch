@@ -96,6 +96,11 @@ jobs:
                   'FMVFix.vcxproj.filters',
               },
           }
+          allowed_source['main'] = {
+              f'source/{branch}/{path}'
+              for branch in ('ReplayMovies', 'FMVFix')
+              for path in allowed_source[branch]
+          }
           max_screenshot_bytes = 8 * 1024 * 1024
           failures = []
 

@@ -28,6 +28,6 @@
 - [ ] Final validated findings override superseded historical hypotheses.
 - [ ] Tables, code fences and diagrams render correctly in GitHub Markdown.
 - [ ] I ran `git diff --check` on the affected worktree.
-- [ ] No C++/Visual Studio sources, project INIs, binaries, raw logs or Git metadata are included.
+- [ ] C++ and Visual Studio files comply with the explicit source allowlists. No runtime INIs, binaries, raw logs or Git metadata are included.
 - [ ] No original `.mad`, upscaled MP4, captured frame or other copyrighted game asset is included.
 - [ ] No passwords, tokens, private profiles or other sensitive data are included.
