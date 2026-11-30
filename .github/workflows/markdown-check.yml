@@ -57,7 +57,7 @@ jobs:
 
           failures = []
           for branch, ref in branches.items():
-              names = set(git('ls-tree', '-r', '--name-only', ref).decode().splitlines())
+              names = set(git('ls-tree', '-r', '-t', '--name-only', ref).decode().splitlines())
               for path in sorted(p for p in names if p.lower().endswith('.md')):
                   source = git('show', f'{ref}:{path}').decode('utf-8-sig')
                   if re.search(r'\bChapter\s+(I|II|III)\b', source):
