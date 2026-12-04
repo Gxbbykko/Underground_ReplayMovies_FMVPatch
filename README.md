@@ -61,3 +61,16 @@ A later production-oriented source snapshot disabled routine diagnostic reports 
 Documented target: **English PC v1.4 32-bit (`x86`)**. C++ source and Visual Studio project files are published on this branch. Runtime INIs, compiled `.asi` modules, original movies and upscaled MP4 assets are not hosted here. User-ready plugin releases are reserved for **Nexus Mods**.
 
 [← Project hub](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/main) · [FMVPatch documentation](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVPatch)
+
+## License
+
+Copyright (c) 2026 Gxbbykko.
+
+Original project source code and authored documentation are licensed
+under the GNU General Public License, version 3 only (GPL-3.0-only).
+
+See [LICENSE](LICENSE) for the complete license terms.
+
+Third-party code, libraries, trademarks, original game assets,
+cinematics and other proprietary material remain subject to their
+respective rights and licensing terms.
