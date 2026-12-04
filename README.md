@@ -75,3 +75,16 @@ The 4K results describe **15 movies**, not a full 20-movie 4K test. Nine out-of-
 No MP4 files, extracted source frames, copyrighted cinematics, FMVFix implementation source, or compiled ASIs are contained in this repository. The documented environment is the **English PC v1.4 x86** game; other configurations require separate validation. Installable plugin releases are intended for **Nexus Mods**.
 
 [← Project hub](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/main) · [FMVFix](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVFix)
+
+## License
+
+Copyright (c) 2026 Gxbbykko.
+
+Original project source code and authored documentation are licensed
+under the GNU General Public License, version 3 only (GPL-3.0-only).
+
+See [LICENSE](LICENSE) for the complete license terms.
+
+Third-party code, libraries, trademarks, original game assets,
+cinematics and other proprietary material remain subject to their
+respective rights and licensing terms.
