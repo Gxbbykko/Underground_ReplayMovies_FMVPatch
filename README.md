@@ -110,3 +110,16 @@ Start from a branch README, follow its topical `docs/` index and consult its val
 Project documentation and authored integration work: **Gxbbykko**. Investigation was informed by **Extra Options** (ExOpts Team) and the **Widescreen Fix** work associated with **ThirteenAG**. These remain distinct third-party projects; references here do not imply authorship, redistribution permission, or unconditional compatibility. The tested `NA_BOOT` picture-framing path is especially sensitive to the recorded Widescreen Fix cropped-mode geometry.
 
 The user-provided in-game screenshots are illustrative captures, not redistributable standalone movie assets. The game, original FMVs, brands, and all other proprietary assets remain the property of their respective rights holders. See [LICENSE](LICENSE) for the repository's published license; it does not license those third-party assets.
+
+## License
+
+Copyright (c) 2026 Gxbbykko.
+
+Original project source code and authored documentation are licensed
+under the GNU General Public License, version 3 only (GPL-3.0-only).
+
+See [LICENSE](LICENSE) for the complete license terms.
+
+Third-party code, libraries, trademarks, original game assets,
+cinematics and other proprietary material remain subject to their
+respective rights and licensing terms.
