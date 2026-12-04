@@ -70,3 +70,16 @@ Read [Validation](docs/VALIDATION.md) for test scope and [Engineering history](d
 The reverse-engineered baseline is **English PC v1.4 x86**. ReplayMovies source and Visual Studio build projects are available on this branch. Runtime INIs and compiled binaries are distributed separately through Nexus Mods. **Nexus Mods** is the intended channel for compiled releases; no download link is claimed until a public page exists.
 
 [← Project hub](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/main) · [FMVFix](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVFix) · [FMVPatch](https://github.com/Gxbbykko/Underground_ReplayMovies_FMVPatch/tree/FMVPatch)
+
+## License
+
+Copyright (c) 2026 Gxbbykko.
+
+Original project source code and authored documentation are licensed
+under the GNU General Public License, version 3 only (GPL-3.0-only).
+
+See [LICENSE](LICENSE) for the complete license terms.
+
+Third-party code, libraries, trademarks, original game assets,
+cinematics and other proprietary material remain subject to their
+respective rights and licensing terms.
